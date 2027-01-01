@@ -1,6 +1,6 @@
 {
  "last_sig": {
-  "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP": "2nb5Hhr7yxcHR5bBc2Mid9wbPDsCEpV6RYXu65k1PFA9fHBAM1GdV945mYtNUjDSzSqHjVeus79ca5cQ41vjRBam"
+  "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP": "4dc82xRdTpp6uPmUpWwGTfXJYQqo4fgoB8hwzNjaWX9XB7PTeDHdEitp8xj69iFVem5eN78MyimCimcNCrdjxKA5"
  },
  "fired": {
   "BORDR_above_7000000": false
@@ -8,6 +8,6 @@
  "mints": {
   "BORDR": "7dV62dcgMMGARsMu1sUR9tskmwcCFFRA4Qp5yS3eG3hG"
  },
- "last_run": "2027-01-01 18:10 UTC",
+ "last_run": "2027-01-01 23:31 UTC",
  "tg_offset": 604316162
 }
